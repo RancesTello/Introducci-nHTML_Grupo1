@@ -94,5 +94,15 @@ html
 
 </table>
 
-
+<h2>Etiquetas HTML básicas</h2>
+<ul>
+    <li>&lt;html&gt; – Estructura principal</li>
+    <li>&lt;head&gt; – Encabezado del documento</li>
+    <li>&lt;title&gt; – Título de la página</li>
+    <li>&lt;body&gt; – Contenido visible</li>
+    <li>&lt;h1&gt; a &lt;h6&gt; – Encabezados</li>
+    <li>&lt;p&gt; – Párrafo</li>
+    <li>&lt;a&gt; – Enlaces</li>
+    <li>&lt;img&gt; – Imágenes</li>
+</ul>
 
